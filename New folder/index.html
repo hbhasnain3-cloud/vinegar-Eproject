@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinegar Food Restaurant</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="/bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="indexstyle.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Vinegar Food</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active text-orange" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="AboutUs.html">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="mealsDropdown" role="button"
+                            data-bs-toggle="dropdown">Meals</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Regular</a></li>
+                            <li><a class="dropdown-item" href="#">Lunch</a></li>
+                            <li><a class="dropdown-item" href="#">Snacks</a></li>
+                            <li><a class="dropdown-item" href="#">Dessert</a></li>
+                            <li><a class="dropdown-item" href="#">Beverages</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="awards.html">Awards</a></li>
+                    <li class="nav-item"><a class="nav-link" href="catering">Catering</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#recipe">Recipes</a></li>
+                    <li class="nav-item"><a class="nav-link  " href="contact .html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Slider -->
+
+    <div id="heroSlider" class="carousel slide hero-slider" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url(slider\ 1.jpeg)">
+                <div class="carousel-caption">
+                    <h1>Authentic Cuisine with a Modern Twist</h1>
+                    <p class="lead">Experience the finest flavors from around the world in every bite.</p>
+                    <a href="#" class="btn btn-primary">View Our Menu</a>
+                </div>
+            </div>
+            <div class="carousel-item"
+                style="background-image: url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')">
+                <div class="carousel-caption">
+                    <h1>Premium Ingredients, Exceptional Taste</h1>
+                    <p class="lead">We source only the freshest ingredients for our culinary creations.</p>
+                    <a href="#" class="btn btn-primary">Book a Table</a>
+                </div>
+            </div>
+            <div class="carousel-item"
+                style="background-image: url('https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')">
+                <div class="carousel-caption">
+                    <h1>Perfect Setting for Any Occasion</h1>
+                    <p class="lead">From intimate dinners to large celebrations, we've got you covered.</p>
+                    <a href="#" class="btn btn-primary">Plan an Event</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+
+
+    <!-- Highlights Section -->
+    <section class="highlights">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="highlight-item">
+                        <div class="highlight-number">72</div>
+                        <h3>Rotating Menus</h3>
+                        <p>Seasonal menus that change throughout the year</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="highlight-item">
+                        <div class="highlight-number">240K+</div>
+                        <h3>Delicacies</h3>
+                        <p>Unique dishes from around the world</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="highlight-item">
+                        <div class="highlight-number">1000+</div>
+                        <h3>Branches</h3>
+                        <p>Locations across the globe</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Meals Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Meals</h2>
+                <p>Discover our most popular dishes</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Pasta Dish">
+                        <div class="menu-card-body">
+                            <h5 class="menu-card-title">Truffle Pasta</h5>
+                            <p>Handmade pasta with black truffle and parmesan cream sauce</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">$24.99</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Salad Dish">
+                        <div class="menu-card-body">
+                            <h5 class="menu-card-title">Mediterranean Salad</h5>
+                            <p>Fresh greens with olives, feta, and our signature dressing</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">$18.99</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Steak Dish">
+                        <div class="menu-card-body">
+                            <h5 class="menu-card-title">Prime Rib Steak</h5>
+                            <p>Grilled to perfection with herb butter and seasonal vegetables</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-primary fw-bold">$32.99</span>
+                                <a href="#" class="btn btn-sm btn-outline-primary">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Gallery</h2>
+                <p>Take a visual journey through our culinary world</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Restaurant Interior">
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Restaurant Exterior">
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Dining Experience">
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1576854284880-3200b1c6d614?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Chef Preparing Food">
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1510693206972-df098062cb71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Cocktails">
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                            alt="Desserts">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Awards</h2>
+                <p>Recognized excellence in culinary arts</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Best Restaurant 2023</h3>
+                        <p>International Culinary Association</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Michelin Star</h3>
+                        <p>Awarded for exceptional cuisine</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="award-card">
+                        <div class="award-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Chef of the Year</h3>
+                        <p>Executive Chef Maria Rodriguez</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="footer-title">Vinegar Food Restaurant</h5>
+                    <p>Experience world-class cuisine in an elegant setting. Our chefs create culinary masterpieces
+                        using the finest ingredients from around the globe.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-md-0">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Meals</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="footer-title">Contact Info</h5>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> 123 Gourmet Street, Food City</li>
+                        <li><i class="fas fa-phone me-2"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@vinegarfood.com</li>
+                        <li><i class="fas fa-clock me-2"></i> Open: 10:00 AM - 10:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Newsletter</h5>
+                    <p>Subscribe to our newsletter for updates and special offers.</p>
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email">
+                            <button class="btn btn-primary" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            <p class="mb-0">© 2023 Vinegar Food Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & jQuery JS -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/bootstrap-5.3.7-dist/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
